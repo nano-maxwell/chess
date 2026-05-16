@@ -1,0 +1,3 @@
+C:/Users/maxmo/Documents/Programming/chess/build/CMakeFiles/chess.dir
+C:/Users/maxmo/Documents/Programming/chess/build/CMakeFiles/edit_cache.dir
+C:/Users/maxmo/Documents/Programming/chess/build/CMakeFiles/rebuild_cache.dir
