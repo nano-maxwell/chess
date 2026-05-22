@@ -286,6 +286,8 @@ CMakeFiles/chess.dir/src/renderer.cpp.obj: \
  C:/msys64/ucrt64/include/SFML/System/MemoryInputStream.hpp \
  C:/msys64/ucrt64/include/SFML/System/Sleep.hpp \
  C:/msys64/ucrt64/include/c++/15.2.0/iostream \
- C:/Users/maxmo/Documents/Programming/chess/include/renderer.h \
+ C:/Users/maxmo/Documents/Programming/chess/include/move_generator.h \
  C:/Users/maxmo/Documents/Programming/chess/include/board.h \
- C:/Users/maxmo/Documents/Programming/chess/include/types.h
+ C:/Users/maxmo/Documents/Programming/chess/include/types.h \
+ C:/Users/maxmo/Documents/Programming/chess/include/renderer.h \
+ C:/Users/maxmo/Documents/Programming/chess/include/game.h

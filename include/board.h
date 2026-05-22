@@ -1,4 +1,6 @@
-#pragma once
+#ifndef CHESS_BOARD_H_
+#define CHESS_BOARD_H_
+
 #include "types.h"
 #include <optional>
 
@@ -11,3 +13,5 @@ public:
 private:
     std::optional<Piece> squares_[8][8];
 };
+
+#endif

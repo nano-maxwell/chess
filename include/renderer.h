@@ -1,14 +1,18 @@
-#pragma once
-#include "board.h"
+#ifndef CHESS_RENDERER_H_
+#define CHESS_RENDERER_H_
+
+#include "game.h"
 #include <SFML/Graphics.hpp>
 
 class Renderer {
 public:
-    Renderer(Board& board, sf::RenderWindow& window);
+    Renderer(const Game& game, sf::RenderWindow& window);
     void Draw();
 
 private:
-    Board& board_;
+    const Game& game_;
     sf::RenderWindow& window_;
     sf::Texture textures_[2][6];
 };
+
+#endif

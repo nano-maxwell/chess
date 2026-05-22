@@ -9,6 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "C:/Users/maxmo/Documents/Programming/chess/src/board.cpp" "CMakeFiles/chess.dir/src/board.cpp.obj" "gcc" "CMakeFiles/chess.dir/src/board.cpp.obj.d"
+  "C:/Users/maxmo/Documents/Programming/chess/src/game.cpp" "CMakeFiles/chess.dir/src/game.cpp.obj" "gcc" "CMakeFiles/chess.dir/src/game.cpp.obj.d"
   "C:/Users/maxmo/Documents/Programming/chess/src/main.cpp" "CMakeFiles/chess.dir/src/main.cpp.obj" "gcc" "CMakeFiles/chess.dir/src/main.cpp.obj.d"
   "C:/Users/maxmo/Documents/Programming/chess/src/move_generator.cpp" "CMakeFiles/chess.dir/src/move_generator.cpp.obj" "gcc" "CMakeFiles/chess.dir/src/move_generator.cpp.obj.d"
   "C:/Users/maxmo/Documents/Programming/chess/src/renderer.cpp" "CMakeFiles/chess.dir/src/renderer.cpp.obj" "gcc" "CMakeFiles/chess.dir/src/renderer.cpp.obj.d"

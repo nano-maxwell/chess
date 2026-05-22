@@ -35,6 +35,7 @@ CMakeFiles/chess.dir/src/move_generator.cpp.obj: \
  C:/msys64/ucrt64/include/c++/15.2.0/debug/assertions.h \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/utility.h \
  C:/Users/maxmo/Documents/Programming/chess/include/move_generator.h \
+ C:/Users/maxmo/Documents/Programming/chess/include/board.h \
  C:/msys64/ucrt64/include/c++/15.2.0/vector \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/requires_hosted.h \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/stl_algobase.h \
@@ -69,6 +70,7 @@ CMakeFiles/chess.dir/src/move_generator.cpp.obj: \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/uses_allocator.h \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/uses_allocator_args.h \
  C:/msys64/ucrt64/include/c++/15.2.0/tuple \
+ C:/Users/maxmo/Documents/Programming/chess/include/types.h \
  C:/msys64/ucrt64/include/c++/15.2.0/cmath \
  C:/msys64/ucrt64/include/math.h \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/std_abs.h \

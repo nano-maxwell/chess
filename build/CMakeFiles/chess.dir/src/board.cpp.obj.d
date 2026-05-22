@@ -33,4 +33,5 @@ CMakeFiles/chess.dir/src/board.cpp.obj: \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/stl_iterator_base_funcs.h \
  C:/msys64/ucrt64/include/c++/15.2.0/bits/concept_check.h \
  C:/msys64/ucrt64/include/c++/15.2.0/debug/assertions.h \
- C:/msys64/ucrt64/include/c++/15.2.0/bits/utility.h
+ C:/msys64/ucrt64/include/c++/15.2.0/bits/utility.h \
+ C:/Users/maxmo/Documents/Programming/chess/include/types.h

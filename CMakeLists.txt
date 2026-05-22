@@ -7,7 +7,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 find_package(SFML 3 COMPONENTS Graphics Window System REQUIRED)
 
-add_executable(chess src/main.cpp src/board.cpp src/renderer.cpp src/move_generator.cpp)
+add_executable(chess src/main.cpp src/board.cpp src/renderer.cpp src/move_generator.cpp src/game.cpp)
 
 target_include_directories(chess PRIVATE include)
 

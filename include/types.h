@@ -1,4 +1,5 @@
-#pragma once
+#ifndef CHESS_TYPES_H_
+#define CHESS_TYPES_H_
 
 enum class Color { White, Black };
 
@@ -22,3 +23,5 @@ struct Move {
     Square start_location;
     Square end_location;
 };
+
+#endif
